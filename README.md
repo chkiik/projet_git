@@ -18,7 +18,7 @@ index 0000000..a3b48eb
 --- /dev/null
 +++ b/docs/charte-collaboration.md
 @@ -0,0 +1,35 @@
-+# Charte de collaboration
+## Charte de collaboration
 +
 +## 1. Convention de nommage des branches
 +- `main` : branche principale, toujours stable.
